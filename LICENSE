@@ -1,4 +1,15 @@
-                    GNU GENERAL PUBLIC LICENSE
+Copyright (C) 2025 Deepthi Narasimhan 
+
+DREAMP.RTE is published under this license comprising of the GNU General Public License v3.0 along with the Contextual Copyleft AI (CCAI) Clause
+
+LICENSE
+
+                      Contextual Copyleft AI (CCAI) Clause
+
+If this software is used to train, fine-tune, or otherwise generate any machine learning model or generative AI system, any resulting model, dataset, or system must be released under terms no more restrictive than this license. This includes the requirement to make available the training code, a description of the data used in training, and the model’s parameters and architecture. Providing access to such a model or its outputs via a network is considered distribution and triggers this obligation.
+
+
+                      GNU GENERAL PUBLIC LICENSE
                        Version 3, 29 June 2007
 
  Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
